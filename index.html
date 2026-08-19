@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Mobile responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#151225">
+  <meta
+    name="description"
+    content="NIGHT LORD SIAWASH WhatsApp Bot Panel"
+  >
+
+  <title>NIGHT LORD SIAWASH</title>
+
+  <style>
+    /* =========================================================
+       NIGHT LORD SIAWASH
+       MAIN WEBSITE STYLE
+       ========================================================= */
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #ffffff;
+      background:
+        radial-gradient(
+          circle at top,
+          #30265c 0%,
+          #19152d 45%,
+          #0d0b16 100%
+        );
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: auto;
+      padding: 30px 18px 50px;
+    }
+
+    /* ================= HEADER ================= */
+
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo h1 {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #9b8cff;
+      text-shadow: 0 0 25px rgba(137, 113, 255, 0.35);
+    }
+
+    .logo p {
+      margin-top: 10px;
+      color: #aaa6b8;
+      font-size: 18px;
+    }
+
+    /* ================= CARD ================= */
+
+    .card {
+      background: rgba(29, 26, 50, 0.88);
+      border: 1px solid #454064;
+      border-radius: 25px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+    }
+
+    .card-title {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 22px;
+    }
+
+    /* ================= SERVER ================= */
+
+    .server-info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .server-status {
+      color: #00d9a6;
+      font-size: 17px;
+      font-weight: bold;
+    }
+
+    .server-description {
+      margin-top: 6px;
+      color: #92909d;
+      font-size: 14px;
+    }
+
+    select,
+    input {
+      width: 100%;
+      border: 1px solid #514d68;
+      border-radius: 17px;
+      background: #29263a;
+      color: #ffffff;
+      padding: 16px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    select:focus,
+    input:focus {
+      border-color: #8070ff;
+    }
+
+    .server-select {
+      max-width: 300px;
+    }
+
+    /* ================= INFO ================= */
+
+    .info-box {
+      border: 1px solid #176b61;
+      background: rgba(16, 48, 52, 0.65);
+      border-radius: 22px;
+      padding: 19px;
+      margin-bottom: 20px;
+      color: #d9d7df;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .info-box strong {
+      color: #8e83ff;
+    }
+
+    /* ================= FORM ================= */
+
+    .label {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 17px;
+      font-weight: bold;
+    }
+
+    .hint {
+      margin-top: 9px;
+      margin-bottom: 18px;
+      color: #85818f;
+      font-size: 13px;
+    }
+
+    /* ================= BUTTON ================= */
+
+    .main-button {
+      width: 100%;
+      padding: 17px;
+      border: none;
+      border-radius: 17px;
+      color: #ffffff;
+      background: linear-gradient(
+        90deg,
+        #5b6ee8,
+        #7547bd
+      );
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .main-button:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.1);
+    }
+
+    .main-button:active {
+      transform: scale(0.98);
+    }
+
+    /* ================= CODE AREA ================= */
+
+    .code-box {
+      min-height: 85px;
+      margin-top: 18px;
+      padding: 24px;
+      border: 1px solid #3f3a4e;
+      border-radius: 18px;
+      background: #100e17;
+      color: #9b97a6;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .success {
+      color: #00d9a6;
+    }
+
+    .warning {
+      color: #ffcc66;
+    }
+
+    /* ================= CHANNELS ================= */
+
+    .channel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 0;
+      border-bottom: 1px solid #39354a;
+    }
+
+    .channel:last-child {
+      border-bottom: none;
+    }
+
+    .channel-name {
+      color: #ffffff;
+      font-size: 15px;
+    }
+
+    .channel-button {
+      width: auto;
+      padding: 9px 15px;
+      border: none;
+      border-radius: 12px;
+      background: #5c51d8;
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      color: #777382;
+      font-size: 13px;
+    }
+
+    /* ================= MOBILE ================= */
+
+    @media (max-width: 600px) {
+
+      .container {
+        padding: 24px 14px 40px;
+      }
+
+      .logo h1 {
+        font-size: 28px;
+      }
+
+      .logo p {
+        font-size: 16px;
+      }
+
+      .card {
+        padding: 19px;
+        border-radius: 21px;
+      }
+
+      .server-info {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .server-select {
+        max-width: none;
+      }
+
+      .channel {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="logo">
+      <h1>NIGHT LORD SIAWASH</h1>
+      <p>Generate Your Pairing Code</p>
+    </header>
+
+
+    <!-- =====================================================
+         SERVER SECTION
+         ===================================================== -->
+
+    <section class="card">
+
+      <div class="card-title">
+        Select Server
+      </div>
+
+      <div class="server-info">
+
+        <div>
+          <div class="server-status">
+            ● <span id="onlineServers">20</span> Active
+          </div>
+
+          <div class="server-description">
+            Servers online
+          </div>
+        </div>
+
+        <div class="server-select">
+          <select id="serverSelect">
+            <option value="">
+              Select Server
+            </option>
+          </select>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         INFORMATION
+         ===================================================== -->
+
+    <section class="info-box">
+
+      <strong>ⓘ Information</strong>
+      <br>
+
+      Select a server, enter your WhatsApp number,
+      and click <strong>Generate Pair Code</strong>.
+
+      <br><br>
+
+      The actual WhatsApp connection service will be
+      connected through the secure backend later.
+
+    </section>
+
+
+    <!-- =====================================================
+         WHATSAPP NUMBER
+         ===================================================== -->
+
+    <section class="card">
+
+      <label class="label" for="phone">
+        WhatsApp Number
+      </label>
+
+      <input
+        id="phone"
+        type="tel"
+        inputmode="numeric"
+        autocomplete="tel"
+        placeholder="9379XXXXXXXX"
+      >
+
+      <div class="hint">
+        💡 Enter the country code.
+        Example: 93 for Afghanistan.
+      </div>
+
+
+      <button
+        class="main-button"
+        id="generateButton"
+        type="button"
+      >
+        🔑 Generate Pair Code
+      </button>
+
+
+      <div
+        class="code-box"
+        id="codeBox"
+      >
+        Your pairing code will appear here.
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CHANNELS
+         ===================================================== -->
+
+    <section class="card">
+
+      <div class="card-title">
+        NIGHT LORD SIAWASH Channels
+      </div>
+
+      <div id="channels"></div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer>
+      © 2026 NIGHT LORD SIAWASH
+    </footer>
+
+  </main>
+
+
+  <script>
+
+    /* ========================================================
+       NIGHT LORD SIAWASH
+       WEBSITE JAVASCRIPT
+       ======================================================== */
+
+
+    /* ================= SERVER DATA ================= */
+
+    const servers = [];
+
+    /*
+      اینجا ۲۰ سرور ساخته می‌شود.
+
+      بعداً اگر Backend ساختیم،
+      اطلاعات واقعی سرورها را از Backend می‌گیریم.
+    */
+
+    for (let i = 1; i <= 20; i++) {
+
+      servers.push({
+        id: i,
+        name: "Server " + String(i).padStart(2, "0"),
+        status: "Active",
+        users: 0,
+        capacity: 50
+      });
+
+    }
+
+
+    /* ================= LOAD SERVERS ================= */
+
+    const serverSelect =
+      document.getElementById("serverSelect");
+
+
+    servers.forEach(server => {
+
+      const option =
+        document.createElement("option");
+
+      option.value = server.id;
+
+      option.textContent =
+        `${server.name} — ${server.users}/${server.capacity}`;
+
+      serverSelect.appendChild(option);
+
+    });
+
+
+    /* ================= CHANNEL DATA ================= */
+
+    const channels = [
+
+      {
+        name: "WhatsApp Channel 01",
+        url: "https://whatsapp.com/channel/0029VbC2Em390x2yEGLtuS1m"
+      },
+
+      {
+        name: "WhatsApp Channel 02",
+        url: "https://whatsapp.com/channel/0029VayBtTv7z4kd8pudOZ2o"
+      },
+
+      {
+        name: "WhatsApp Channel 03",
+        url: "https://whatsapp.com/channel/0029VbCIMPi5K3ze5N8iDj07"
+      },
+
+      {
+        name: "WhatsApp Channel 04",
+        url: "https://whatsapp.com/channel/0029VbCt0QwAYlURegmYYp2J"
+      }
+
+    ];
+
+
+    /* ================= DISPLAY CHANNELS ================= */
+
+    const channelsContainer =
+      document.getElementById("channels");
+
+
+    channels.forEach(channel => {
+
+      const row =
+        document.createElement("div");
+
+      row.className = "channel";
+
+      row.innerHTML = `
+
+        <span class="channel-name">
+          ${channel.name}
+        </span>
+
+        <a
+          class="channel-button"
+          href="${channel.url}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Follow
+        </a>
+
+      `;
+
+      channelsContainer.appendChild(row);
+
+    });
+
+
+    /* ================= GENERATE BUTTON ================= */
+
+    const generateButton =
+      document.getElementById("generateButton");
+
+
+    generateButton.addEventListener(
+      "click",
+      generatePairCode
+    );
+
+
+    /* ================= GENERATE FUNCTION ================= */
+
+    function generatePairCode() {
+
+      const phone =
+        document.getElementById("phone")
+          .value
+          .trim();
+
+      const server =
+        serverSelect.value;
+
+      const codeBox =
+        document.getElementById("codeBox");
+
+
+      /* Check server */
+
+      if (!server) {
+
+        codeBox.innerHTML =
+          '<span class="warning">' +
+          '⚠️ Please select a server first.' +
+          '</span>';
+
+        return;
+
+      }
+
+
+      /* Check phone */
+
+      if (!/^[0-9]{8,15}$/.test(phone)) {
+
+        codeBox.innerHTML =
+          '<span class="warning">' +
+          '⚠️ Please enter a valid number.' +
+          '</span>';
+
+        return;
+
+      }
+
+
+      /*
+        IMPORTANT:
+
+        این قسمت فعلاً فقط Frontend است.
+
+        Pairing Code واقعی نباید داخل
+        JavaScript سایت تولید شود.
+
+        بعداً اینجا یک درخواست امن
+        به Backend می‌فرستیم.
+      */
+
+
+      codeBox.innerHTML =
+        '<span class="success">' +
+        '✓ Request received' +
+        '</span>' +
+        '<br><br>' +
+        '<small>' +
+        'The secure backend pairing service ' +
+        'will be connected here.' +
+        '</small>';
+
+    }
+
+
+  </script>
+
+</body>
+  </html>
